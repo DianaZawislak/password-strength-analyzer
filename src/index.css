@@ -1,0 +1,9 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: #0a0f0a;
+  min-height: 100svh;
+}
